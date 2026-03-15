@@ -1,0 +1,21 @@
+# AzubiHeft Support
+
+Danke, dass du AzubiHeft nutzt.
+
+## Kontakt
+Bei Fragen oder Problemen:
+- Erstelle ein Issue im GitHub-Repository.
+- Beschreibe bitte Gerät, iOS-Version und App-Version.
+
+## Häufige Themen
+### iCloud-Synchronisation
+AzubiHeft synchronisiert über CloudKit, wenn iCloud auf dem Gerät aktiv ist.
+
+### Benachrichtigungen
+Erinnerungen funktionieren nur, wenn Benachrichtigungen in iOS erlaubt sind.
+
+### Premium / Abos
+Käufe und Verwaltung laufen über Apple StoreKit.
+
+## Impressum / Entwickler
+Max Rupietta
